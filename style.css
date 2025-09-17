@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(194, 193, 193);
+}
+header{
+    text-align: center;
+    color: rgb(82, 7, 117);
+}
+#links{
+    text-align: center;
+}
+section{
+    text-align: center;
+    background-color: white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px; width: 15%;
+}
+h3{
+    text-align: center;
+}
+p{
+    color: rgb(122, 24, 24);
+}
